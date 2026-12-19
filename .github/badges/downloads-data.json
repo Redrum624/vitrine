@@ -4323,6 +4323,38 @@
         "v1.24.1": 14,
         "v1.24.0": 5
       }
+    },
+    {
+      "date": "2026-12-19",
+      "total": 845,
+      "raw_total": 812,
+      "by_release": {
+        "v1.40.3": 153,
+        "v1.40.2": 5,
+        "v1.40.1": 5,
+        "v1.40.0": 194,
+        "v1.39.0": 8,
+        "v1.38.1": 9,
+        "v1.38.0": 11,
+        "v1.37.0": 285,
+        "v1.36.0": 8,
+        "v1.35.0": 9,
+        "v1.34.2": 8,
+        "v1.34.1": 6,
+        "v1.34.0": 7,
+        "v1.33.0": 6,
+        "v1.32.0": 6,
+        "v1.31.0": 6,
+        "v1.30.0": 7,
+        "v1.29.0": 9,
+        "v1.28.1": 6,
+        "v1.28.0": 8,
+        "v1.27.0": 6,
+        "v1.26.0": 20,
+        "v1.25.0": 9,
+        "v1.24.1": 15,
+        "v1.24.0": 6
+      }
     }
   ],
   "latest_release": "v1.40.3",
@@ -4331,242 +4363,242 @@
     "474757395": {
       "tag": "v1.24.0",
       "name": "Vitrine.Setup.1.24.0.exe",
-      "max": 5
+      "max": 6
     },
     "474827707": {
       "tag": "v1.24.1",
       "name": "Vitrine.Setup.1.24.1.exe",
-      "max": 14
+      "max": 15
     },
     "477808091": {
       "tag": "v1.25.0",
       "name": "Vitrine.1.25.0.portable.exe",
-      "max": 2
+      "max": 3
     },
     "477808095": {
       "tag": "v1.25.0",
       "name": "Vitrine.Setup.1.25.0.exe",
-      "max": 5
+      "max": 6
     },
     "477975878": {
       "tag": "v1.26.0",
       "name": "Vitrine.1.26.0.portable.exe",
-      "max": 8
+      "max": 9
     },
     "477975879": {
       "tag": "v1.26.0",
       "name": "Vitrine.Setup.1.26.0.exe",
-      "max": 10
+      "max": 11
     },
     "480331713": {
       "tag": "v1.27.0",
       "name": "Vitrine.Setup.1.27.0.exe",
-      "max": 2
+      "max": 3
     },
     "480331714": {
       "tag": "v1.27.0",
       "name": "Vitrine.1.27.0.portable.exe",
-      "max": 2
+      "max": 3
     },
     "480400235": {
       "tag": "v1.28.0",
       "name": "Vitrine.1.28.0.portable.exe",
-      "max": 4
+      "max": 5
     },
     "480400237": {
       "tag": "v1.28.0",
       "name": "Vitrine.Setup.1.28.0.exe",
-      "max": 2
+      "max": 3
     },
     "482092398": {
       "tag": "v1.28.1",
       "name": "Vitrine.1.28.1.portable.exe",
-      "max": 2
+      "max": 3
     },
     "482092402": {
       "tag": "v1.28.1",
       "name": "Vitrine.Setup.1.28.1.exe",
-      "max": 2
+      "max": 3
     },
     "482126666": {
       "tag": "v1.29.0",
       "name": "Vitrine.1.29.0.portable.exe",
-      "max": 3
+      "max": 4
     },
     "482126669": {
       "tag": "v1.29.0",
       "name": "Vitrine.Setup.1.29.0.exe",
-      "max": 4
+      "max": 5
     },
     "482632973": {
       "tag": "v1.30.0",
       "name": "Vitrine.Setup.1.30.0.exe",
-      "max": 3
+      "max": 4
     },
     "482632975": {
       "tag": "v1.30.0",
       "name": "Vitrine.1.30.0.portable.exe",
-      "max": 2
+      "max": 3
     },
     "482667833": {
       "tag": "v1.31.0",
       "name": "Vitrine.Setup.1.31.0.exe",
-      "max": 2
+      "max": 3
     },
     "482667834": {
       "tag": "v1.31.0",
       "name": "Vitrine.1.31.0.portable.exe",
-      "max": 2
+      "max": 3
     },
     "482692604": {
       "tag": "v1.32.0",
       "name": "Vitrine.1.32.0.portable.exe",
-      "max": 2
+      "max": 3
     },
     "482692605": {
       "tag": "v1.32.0",
       "name": "Vitrine.Setup.1.32.0.exe",
-      "max": 2
+      "max": 3
     },
     "482706184": {
       "tag": "v1.33.0",
       "name": "Vitrine.Setup.1.33.0.exe",
-      "max": 2
+      "max": 3
     },
     "482706187": {
       "tag": "v1.33.0",
       "name": "Vitrine.1.33.0.portable.exe",
-      "max": 2
+      "max": 3
     },
     "482716141": {
       "tag": "v1.34.0",
       "name": "Vitrine.1.34.0.portable.exe",
-      "max": 2
+      "max": 3
     },
     "482716142": {
       "tag": "v1.34.0",
       "name": "Vitrine.Setup.1.34.0.exe",
-      "max": 3
+      "max": 4
     },
     "482730481": {
       "tag": "v1.34.1",
       "name": "Vitrine.1.34.1.portable.exe",
-      "max": 2
+      "max": 3
     },
     "482730484": {
       "tag": "v1.34.1",
       "name": "Vitrine.Setup.1.34.1.exe",
-      "max": 2
+      "max": 3
     },
     "482748602": {
       "tag": "v1.34.2",
       "name": "Vitrine.1.34.2.portable.exe",
-      "max": 3
+      "max": 4
     },
     "482748606": {
       "tag": "v1.34.2",
       "name": "Vitrine.Setup.1.34.2.exe",
-      "max": 3
+      "max": 4
     },
     "483984688": {
       "tag": "v1.35.0",
       "name": "Vitrine.1.35.0.portable.exe",
-      "max": 4
+      "max": 5
     },
     "483984689": {
       "tag": "v1.35.0",
       "name": "Vitrine.Setup.1.35.0.exe",
-      "max": 3
+      "max": 4
     },
     "487289027": {
       "tag": "v1.36.0",
       "name": "Vitrine.Setup.1.36.0.exe",
-      "max": 4
+      "max": 5
     },
     "487289035": {
       "tag": "v1.36.0",
       "name": "Vitrine.1.36.0.portable.exe",
-      "max": 2
+      "max": 3
     },
     "487525899": {
       "tag": "v1.37.0",
       "name": "Vitrine.Setup.1.37.0.exe",
-      "max": 191
+      "max": 192
     },
     "487525900": {
       "tag": "v1.37.0",
       "name": "Vitrine.1.37.0.portable.exe",
-      "max": 92
+      "max": 93
     },
     "628377000": {
       "tag": "v1.38.0",
       "name": "Vitrine.Setup.1.38.0.exe",
-      "max": 7
+      "max": 8
     },
     "628377003": {
       "tag": "v1.38.0",
       "name": "Vitrine.1.38.0.portable.exe",
-      "max": 2
+      "max": 3
     },
     "635306021": {
       "tag": "v1.38.1",
       "name": "Vitrine.Setup.1.38.1.exe",
-      "max": 4
+      "max": 5
     },
     "635306023": {
       "tag": "v1.38.1",
       "name": "Vitrine.1.38.1.portable.exe",
-      "max": 3
+      "max": 4
     },
     "637136047": {
       "tag": "v1.39.0",
       "name": "Vitrine.1.39.0.portable.exe",
-      "max": 4
+      "max": 5
     },
     "637136051": {
       "tag": "v1.39.0",
       "name": "Vitrine.Setup.1.39.0.exe",
-      "max": 2
+      "max": 3
     },
     "642430777": {
       "tag": "v1.40.0",
       "name": "Vitrine-1.40.0-portable.exe",
-      "max": 64
+      "max": 65
     },
     "642430778": {
       "tag": "v1.40.0",
       "name": "Vitrine-Setup-1.40.0.exe",
-      "max": 128
+      "max": 129
     },
     "765267407": {
       "tag": "v1.40.1",
       "name": "Vitrine-Setup-1.40.1.exe",
-      "max": 2
+      "max": 3
     },
     "765267413": {
       "tag": "v1.40.1",
       "name": "Vitrine-1.40.1-portable.exe",
-      "max": 1
+      "max": 2
     },
     "765643754": {
       "tag": "v1.40.2",
       "name": "Vitrine-1.40.2-portable.exe",
-      "max": 1
+      "max": 2
     },
     "765643759": {
       "tag": "v1.40.2",
       "name": "Vitrine-Setup-1.40.2.exe",
-      "max": 2
+      "max": 3
     },
     "766208148": {
       "tag": "v1.40.3",
       "name": "Vitrine-1.40.3-portable.exe",
-      "max": 48
+      "max": 49
     },
     "766208151": {
       "tag": "v1.40.3",
       "name": "Vitrine-Setup-1.40.3.exe",
-      "max": 102
+      "max": 104
     }
   }
 }
